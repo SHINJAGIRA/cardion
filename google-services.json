@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1026738564666",
+    "project_id": "cardion-fab25",
+    "storage_bucket": "cardion-fab25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026738564666:android:5a3e641d97362c7b190f03",
+        "android_client_info": {
+          "package_name": "com.cardion.cardion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCnxi9sO1jXFARjpgn6tP6QB9u3xuvHYI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
